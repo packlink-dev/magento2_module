@@ -69,12 +69,8 @@
                 configuration = {
                     'login': {
                         'submit': "<?= $block->escapeUrl($block->getControllerUrl('Login', 'login')); ?>",
-                        'listOfCountriesUrl': "<?= $block->escapeUrl($block->getControllerUrl('RegistrationRegions', 'getRegions')); ?>",
+                        'listOfCountriesUrl': "<?= $block->escapeUrl($block->getControllerUrl('RegistrationRegions', 'getRegistrationLinks')); ?>",
                         'logoPath': '',
-                    },
-                    'register': {
-                        'getRegistrationData': "<?= $block->escapeUrl($block->getControllerUrl('Registration', 'getRegisterData')); ?>",
-                        'submit': "<?= $block->escapeUrl($block->getControllerUrl('Registration', 'register'))?>",
                     },
                     'onboarding-state': {
                         'getState': "<?= $block->escapeUrl($block->getControllerUrl('Onboarding', 'getCurrentState')); ?>",

@@ -278,6 +278,8 @@ class Bootstrap extends BootstrapComponent
                 return new FileResolverService([
                     $viewDir . '/adminhtml/web/packlink/countries',
                     $viewDir . '/adminhtml/web/packlink/brand/countries',
+                    // Module labels that integration core 3.7.6 does not have (e.g. the registration link notice).
+                    $viewDir . '/adminhtml/web/translations',
                 ]);
             }
         );

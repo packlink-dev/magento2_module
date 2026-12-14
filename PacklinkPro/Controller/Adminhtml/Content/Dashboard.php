@@ -161,9 +161,6 @@ class Dashboard extends Action
                 'pl-shipping-services-list' => file_get_contents($baseDir . 'shipping-services-list.html'),
             ],
             'pl-pricing-policy-modal' => file_get_contents($baseDir . 'pricing-policy-modal.html'),
-            'pl-register-page' => [
-                'pl-main-page-holder' => file_get_contents($baseDir . 'register.html'),
-            ],
             'pl-register-modal' => file_get_contents($baseDir . 'register-modal.html'),
             'pl-system-info-modal' => file_get_contents($baseDir . 'system-info-modal.html'),
         ];

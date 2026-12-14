@@ -3,6 +3,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [1.6.0](https://github.com/packlink-dev/magento2_module/compare/v1.5.6...1.6.0)
+### Changed
+- Packlink PRO requires multi-factor authentication, so an account can only be created on Packlink PRO. Choosing a country in the "Register me" window now opens the Packlink PRO registration page in a new tab, in the admin user's language, and the window says that the account is created on Packlink PRO
+### Removed
+- Removed the embedded registration form
+
 ## [1.5.6](https://github.com/packlink-dev/magento2_module/compare/v1.5.5...1.5.6)
 ### Changed
 - Rebrand the module to the new Packlink PRO logo and Figtree font, with black delivery type icons and a black drop-off map pin at checkout
