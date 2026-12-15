@@ -35,7 +35,6 @@
         <link src="Packlink_PacklinkPro::packlink/js/PageControllerFactory.js"/>
         <link src="Packlink_PacklinkPro::packlink/js/PickShippingServiceController.js"/>
         <link src="Packlink_PacklinkPro::packlink/js/PricePolicyController.js"/>
-        <link src="Packlink_PacklinkPro::packlink/js/RegisterController.js"/>
         <link src="Packlink_PacklinkPro::packlink/js/RegisterModalController.js"/>
         <link src="Packlink_PacklinkPro::packlink/js/UtilityService.js"/>
         <link src="Packlink_PacklinkPro::packlink/js/ResponseService.js"/>

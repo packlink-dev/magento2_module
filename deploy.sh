@@ -44,6 +44,9 @@ removeUnnecessaryFiles() {
   rm -rf packlink/PacklinkPro/IntegrationCore/Infrastructure/Serializer/Concrete/NativeSerializer.php
   rm -rf packlink/PacklinkPro/view/adminhtml/web/packlink/countries/fromCSV.php
   rm -rf packlink/PacklinkPro/view/adminhtml/web/packlink/countries/toCSV.php
+  rm -rf packlink/PacklinkPro/view/adminhtml/web/packlink/js/RegisterController.js
+  rm -rf packlink/PacklinkPro/view/adminhtml/web/packlink/templates/register.html
+  rm -rf packlink/PacklinkPro/view/frontend/web/packlink/js/RegisterController.js
 }
 
 createZipArchives() {

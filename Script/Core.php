@@ -137,7 +137,8 @@ class Core
 
     /**
      * Overwrites the core resources with the Packlink PRO rebrand (logo, Figtree font, black delivery icons
-     * and map pin), kept in Script/Resources because the module stays on integration core 3.7.6.
+     * and map pin) and the core 3.10.0 registration link (register modal opens Packlink PRO in a new tab),
+     * kept in Script/Resources because the module stays on integration core 3.7.6.
      */
     private static function copyRebrandResources()
     {
@@ -146,6 +147,7 @@ class Core
             __DIR__ . '/Resources/images',
             __DIR__ . '/../PacklinkPro/view/adminhtml/web/packlink/images'
         );
+        self::copyDirectory(__DIR__ . '/Resources/js', __DIR__ . '/../PacklinkPro/view/adminhtml/web/packlink/js');
         self::copyDirectory(
             __DIR__ . '/Resources/templates',
             __DIR__ . '/../PacklinkPro/view/adminhtml/web/packlink/templates'
